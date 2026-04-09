@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS event_reminder_db;
+USE event_reminder_db;
+
+CREATE TABLE IF NOT EXISTS events (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    event VARCHAR(255) NOT NULL,
+    date DATETIME NOT NULL
+);
